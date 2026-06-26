@@ -1,0 +1,16 @@
+# Build output
+/target
+
+# AOF persistence files (runtime generated)
+*.aof
+
+# Temporary files
+*.tmp
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db

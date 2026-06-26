@@ -1,0 +1,10 @@
+[package]
+name = "todo_cli"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+#serde的derive功能允许我们使用宏来自动生成序列化和反序列化代码，这样我们就不需要手动编写这些代码了。
+serde = { version = "1.0", features = ["derive"] }
+#serde_json是serde的一个子模块，它提供了对JSON格式的序列化和反序列化支持。
+serde_json = "1.0"

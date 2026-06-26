@@ -1,0 +1,61 @@
+# Rust 编译产物
+/target/
+*.exe
+*.exe.pdb
+*.dll
+*.so
+*.dylib
+
+# Rust 源码备份
+*.rs.bk
+
+# Rust 编译器输出
+*.rlib
+*.prof
+*.gcda
+*.gcno
+*.gcov
+
+# IDE 文件
+.vscode/
+.idea/
+
+# OS 文件
+.DS_Store
+Thumbs.db
+
+# 运行时数据文件（根据项目需要调整）
+todos.json
+*.db
+*.sqlite
+
+# IDE 文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.iml
+
+# 操作系统生成文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 依赖缓存
+.cargo/
+
+# 生成的文档
+/docs/
+/target/doc/
+
+# 调试文件
+*.pdb
+*.dSYM/
+
+# 日志文件
+*.log
+
+# 环境变量文件
+.env
+.env.local
